@@ -52,7 +52,7 @@ def updating_phone_number(old_phone, new_phone):
             cur.execute(
                 "update Phonebook set phone = %s where phone = %s;",
                 (new_phone, old_phone)
-            )
+            ) 
 
 def updating_name(old_name, new_name):
     config = load_config()
